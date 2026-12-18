@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan de campaña propio · Plutarco 1418 · ene–abr 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --g1: #0b3d37;
+      --g2: #145a50;
+      --g3: #1f7a68;
+      --gold: #d6a84e;
+      --mint: #e9f5f0;
+      --navy: #1c2b40;
+      --ink: #1d2433;
+      --muted: #5b6474;
+      --line: #dfe5e3
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact
+    }
+
+    body {
+      margin: 0;
+      background: #eef1f0;
+      color: var(--ink);
+      font: 15px/1.6 Inter, "Liberation Sans", Arial, sans-serif
+    }
+
+    .page {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #fff;
+      box-shadow: 0 2px 24px rgba(0, 0, 0, .08)
+    }
+
+    /* Portada */
+    .cover {
+      position: relative;
+      min-height: 100vh;
+      padding: 72px 64px 56px;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      background: radial-gradient(circle at 85% 10%, rgba(255, 255, 255, .08), transparent 45%), linear-gradient(155deg, var(--g1) 0%, var(--g2) 55%, var(--g3) 100%)
+    }
+
+    .kicker {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      opacity: .8
+    }
+
+    .pill {
+      display: inline-block;
+      margin-top: 56px;
+      padding: 6px 16px;
+      border: 1px solid rgba(255, 255, 255, .55);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      align-self: flex-start
+    }
+
+    .cover h1 {
+      font-size: 54px;
+      line-height: 1.08;
+      font-weight: 800;
+      margin: 22px 0 14px;
+      letter-spacing: -.02em
+    }
+
+    .cover .sub {
+      font-size: 19px;
+      opacity: .88;
+      max-width: 620px
+    }
+
+    .rule {
+      width: 72px;
+      height: 4px;
+      background: var(--gold);
+      border-radius: 2px;
+      margin: 34px 0
+    }
+
+    .cbox {
+      background: rgba(255, 255, 255, .09);
+      border: 1px solid rgba(255, 255, 255, .18);
+      border-radius: 12px;
+      padding: 22px 26px;
+      max-width: 640px
+    }
+
+    .cbox .lbl {
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      margin-bottom: 8px
+    }
+
+    .cbox p {
+      margin: 0;
+      font-size: 16px
+    }
+
+    .cfoot {
+      margin-top: auto;
+      padding-top: 48px;
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      opacity: .9
+    }
+
+    .cfoot b {
+      display: block;
+      font-size: 11px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      opacity: .7;
+      font-weight: 600
+    }
+
+    /* Índice */
+    .toc {
+      padding: 56px 64px 8px
+    }
+
+    .toc h3 {
+      font-size: 12px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--g3);
+      margin: 0 0 14px
+    }
+
+    .toc ol {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      columns: 2;
+      column-gap: 40px
+    }
+
+    .toc li {
+      padding: 7px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
+      break-inside: avoid
+    }
+
+    .toc li span {
+      color: var(--g3);
+      font-weight: 700;
+      margin-right: 10px
+    }
+
+    /* Contenido */
+    main {
+      padding: 24px 64px 64px
+    }
+
+    h2.sec {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--navy);
+      margin: 56px 0 18px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--g3);
+      letter-spacing: -.01em
+    }
+
+    h2 .num {
+      color: var(--g3);
+      font-size: 30px;
+      font-weight: 800
+    }
+
+    p {
+      margin: 0 0 14px
+    }
+
+    strong {
+      color: var(--navy)
+    }
+
+    ul,
+    ol {
+      margin: 0 0 16px;
+      padding-left: 22px
+    }
+
+    li {
+      margin: 6px 0
+    }
+
+    ul.bullet li::marker {
+      color: var(--g3)
+    }
+
+    ul.check {
+      list-style: none;
+      padding: 0
+    }
+
+    ul.check li {
+      position: relative;
+      padding: 12px 16px 12px 46px;
+      background: #fbfcfc;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      margin: 8px 0
+    }
+
+    ul.check li::before {
+      content: "";
+      position: absolute;
+      left: 16px;
+      top: 15px;
+      width: 16px;
+      height: 16px;
+      border: 2px solid var(--g3);
+      border-radius: 4px
+    }
+
+    ol.ordered {
+      counter-reset: n;
+      list-style: none;
+      padding: 0
+    }
+
+    ol.ordered li {
+      counter-increment: n;
+      position: relative;
+      padding: 10px 14px 10px 52px;
+      margin: 8px 0;
+      border-left: 3px solid var(--gold);
+      background: #fdfaf3;
+      border-radius: 0 8px 8px 0
+    }
+
+    ol.ordered li::before {
+      content: counter(n);
+      position: absolute;
+      left: 14px;
+      top: 9px;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--g2);
+      color: #fff;
+      font-weight: 700;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 22px;
+      font-size: 13.5px;
+      break-inside: auto
+    }
+
+    thead th {
+      background: var(--navy);
+      color: #fff;
+      text-align: left;
+      font-weight: 600;
+      padding: 10px 12px;
+      vertical-align: bottom
+    }
+
+    thead th:first-child {
+      border-top-left-radius: 6px
+    }
+
+    thead th:last-child {
+      border-top-right-radius: 6px
+    }
+
+    td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top
+    }
+
+    tbody tr:nth-child(even) td {
+      background: #f4f7f6
+    }
+
+    tr {
+      break-inside: avoid
+    }
+
+    td strong {
+      color: var(--g2)
+    }
+
+    .callout {
+      background: var(--mint);
+      border-left: 4px solid var(--g3);
+      border-radius: 0 10px 10px 0;
+      padding: 16px 20px;
+      margin: 18px 0
+    }
+
+    .callout .lbl {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--g3);
+      margin-bottom: 6px
+    }
+
+    .callout p {
+      margin: 0;
+      font-weight: 500
+    }
+
+    .chip {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap
+    }
+
+    .chip.ok {
+      background: #dcf2e6;
+      color: #11643f
+    }
+
+    .chip.adj {
+      background: #fdf0d6;
+      color: #8a5a06
+    }
+
+    .chip.ret {
+      background: #e3ecfb;
+      color: #24508f
+    }
+
+    .chip.save {
+      background: #eceff3;
+      color: #4a5566
+    }
+
+    .chip.no {
+      background: #fbe3e3;
+      color: #9b2424
+    }
+
+    .foot {
+      display: flex;
+      justify-content: space-between;
+      padding: 18px 64px;
+      border-top: 1px solid var(--line);
+      font-size: 12px;
+      color: var(--muted)
+    }
+
+    @page {
+      size: letter;
+      margin: 18mm 16mm 18mm
+    }
+
+    @page: first {
+      margin: 0
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        font-size: 10.5pt
+      }
+
+      .page {
+        box-shadow: none;
+        max-width: none
+      }
+
+      .cover {
+        min-height: 279mm;
+        height: 279mm;
+        page-break-after: always;
+        padding: 28mm 22mm 20mm
+      }
+
+      .toc {
+        padding: 0 0 4mm
+      }
+
+      main {
+        padding: 0
+      }
+
+      h2.sec {
+        margin-top: 26pt
+      }
+
+      h2.sec.pb {
+        break-before: page;
+        margin-top: 0
+      }
+
+      table,
+      .callout,
+      ul.check li,
+      ol.ordered li,
+      .keep {
+        break-inside: avoid
+      }
+
+      thead {
+        display: table-header-group
+      }
+
+      p:has(+table),
+      p:has(+ul),
+      p:has(+ol) {
+        break-after: avoid
+      }
+
+      h2,
+      h3 {
+        break-after: avoid
+      }
+
+      h2.sec {
+        page-break-after: avoid
+      }
+
+      .foot {
+        display: none
+      }
+    }
+
+    @media(max-width:640px) {
+
+      .cover,
+      .toc,
+      main,
+      .foot {
+        padding-left: 22px;
+        padding-right: 22px
+      }
+
+      .cover h1 {
+        font-size: 38px
+      }
+
+      .toc ol {
+        columns: 1
+      }
+
+      table {
+        font-size: 12px
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <section class="cover">
+      <div class="kicker">Plan de campaña · Confidencial</div>
+      <span class="pill">Operación propia · enero a abril de 2027</span>
+      <h1>Plan de campaña propio<br>Plutarco 1418</h1>
+      <div class="sub">Av. Plutarco Elías Calles 1418, CDMX. Venta del inmueble como futura clínica ambulatoria de
+        especialidades.</div>
+      <div class="rule"></div>
+      <div class="cbox">
+        <div class="lbl">Objetivo</div>
+        <p>Que un grupo médico, o un médico ancla que luego sume colegas, visite el edificio con Vivanti y firme la
+          promesa de compraventa.</p>
+      </div>
+      <div class="cfoot">
+        <div><b>Preparado para</b>Inmobiliaria Dos Alicias</div>
+        <div><b>Fecha</b>18 de diciembre de 2026</div>
+        <div><b>Base</b>Plan v2 + entregables de Zarpara</div>
+      </div>
+    </section>
+    <nav class="toc">
+      <h3>Contenido</h3>
+      <ol>
+        <li><span>01</span>Resumen</li>
+        <li><span>02</span>Punto de partida al 18 de diciembre</li>
+        <li><span>03</span>Qué conservamos de Zarpara</li>
+        <li><span>04</span>Qué conservamos y qué cambia de nuestro plan v2</li>
+        <li><span>05</span>Estrategia y mensaje</li>
+        <li><span>06</span>Canales, embudo y audiencias</li>
+        <li><span>07</span>Contenido orgánico</li>
+        <li><span>08</span>Pauta y presupuesto</li>
+        <li><span>09</span>Vivanti</li>
+        <li><span>10</span>Medición y reglas de decisión</li>
+        <li><span>11</span>Correcciones antes de pautar</li>
+        <li><span>12</span>Calendario semana por semana</li>
+        <li><span>13</span>Reglas de oro</li>
+        <li><span>14</span>Decisiones</li>
+      </ol>
+    </nav>
+    <main>
+
+      <h2 class="sec"><span class="num">01</span>Resumen</h2>
+      <p>El objetivo es uno: que un grupo médico, o un médico ancla que luego sume colegas, visite el edificio y firme
+        la promesa de compraventa. Para lograrlo, desde el 11 de enero operamos nosotros una campaña de 12 semanas que
+        junta lo mejor de los dos planes:</p>
+      <ul class="bullet">
+        <li><strong>Vitrina (de Zarpara).</strong> Landing, brochure, anuncios con el edificio y su precio, anuncio de
+          Google y el recorrido de contacto con Vivanti, con códigos de origen para saber qué canal trajo a cada
+          prospecto.</li>
+        <li><strong>Voz (de nuestro plan v2).</strong> Publicaciones educativas para médicos, que no hablan del
+          edificio, sobre práctica privada, ambulatoria y el valor de un grupo médico. Es lo que hace que un médico que
+          revisa el perfil sienta que alguien entiende su realidad, y no que le quieren vender un inmueble.</li>
+      </ul>
+      <div class="callout">
+        <div class="lbl">La idea central</div>
+        <p>Las redes no cierran la venta. Detectan el interés y dan credibilidad; el cierre ocurre en la visita con
+          Vivanti.</p>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Meta a 12 semanas (supuesto, se ajusta con datos del mes 1)</th>
+            <th>Rango</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Visitas a la landing</td>
+            <td>1,500 a 3,000</td>
+          </tr>
+          <tr>
+            <td>Descargas del brochure</td>
+            <td>80 a 150</td>
+          </tr>
+          <tr>
+            <td>Contactos con Vivanti con código de origen</td>
+            <td>15 a 35</td>
+          </tr>
+          <tr>
+            <td>Prospectos que Vivanti marca como calificados</td>
+            <td>6 a 12</td>
+          </tr>
+          <tr>
+            <td>Visitas al edificio</td>
+            <td>4 a 8</td>
+          </tr>
+          <tr>
+            <td>Grupos o médicos ancla en negociación</td>
+            <td>1 a 2</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Pauta: $60,000 más IVA como base y hasta $75,000 si un canal demuestra contactos calificados, repartida en tres
+        meses y movida cada mes hacia ese canal. Paga Inmobiliaria Dos Alicias con su tarjeta de débito empresarial;
+        publica tu equipo.</p>
+      <h2 class="sec brk"><span class="num">02</span>Punto de partida al 18 de diciembre</h2>
+      <p>La vitrina ya está casi lista: falta medir, corregir cuatro cifras y frases, y encender la pauta.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Componente</th>
+            <th>Estado</th>
+            <th>Qué falta</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Landing plutarco1418.mx</td>
+            <td>Publicada en Cloudflare, dominio conectado desde Akky</td>
+            <td>Confirmar Google Analytics 4, píxel de Meta y las 12 pruebas de Zarpara; fecha del aviso de privacidad
+            </td>
+          </tr>
+          <tr>
+            <td>Brochure</td>
+            <td>Versiones «Diciembre 2026» y «Enero 2027»</td>
+            <td>Subir la de enero con el mismo nombre de archivo y corregir dos frases (sección de correcciones)</td>
+          </tr>
+          <tr>
+            <td>Perfiles de Facebook e Instagram</td>
+            <td>Avatar, portada y enlaces cortos /fb e /ig</td>
+            <td>O1 y O4 publicadas; faltan O2, O3 y O5</td>
+          </tr>
+          <tr>
+            <td>Anuncios P1 a P6</td>
+            <td>Listos en 4 formatos, con textos y UTMs</td>
+            <td>Pauta sin configurar; dos piezas requieren ajuste</td>
+          </tr>
+          <tr>
+            <td>Anuncio de Google</td>
+            <td>15 títulos y 4 descripciones</td>
+            <td>Crear cuenta, palabras clave y negativas</td>
+          </tr>
+          <tr>
+            <td>LinkedIn</td>
+            <td>No existe página</td>
+            <td>Crear página de empresa si se aprueba la prueba de un mes</td>
+          </tr>
+          <tr>
+            <td>Vivanti (Joyce Figueroa)</td>
+            <td>Atiende WhatsApp y correo; los mensajes llegan con código de origen</td>
+            <td>Acordar tiempo de respuesta y bitácora semanal compartida</td>
+          </tr>
+          <tr>
+            <td>Estudio del comprador</td>
+            <td>145 compradores potenciales, 83 de alta prioridad, en Médica Sur, San Ángel Inn y Ángeles Universidad
+            </td>
+            <td>Usarlo para palabras clave y segmentación</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Enero juega a favor: según el análisis de temporada de Zarpara, es el mes de menor carga del médico
+        especialista y las búsquedas de inmuebles se recuperan desde la segunda semana.</p>
+      <h2 class="sec brk"><span class="num">03</span>Qué conservamos de Zarpara</h2>
+      <p>Conservamos casi todo lo que Zarpara construyó como vitrina y medición; descartamos su calendario y su lógica
+        de agencia que califica por nosotros. El material es de buena factura: sobrio, con rótulos de «Fotografía
+        actual» y «Propuesta conceptual», y con letra pequeña honesta sobre adecuación y gastos aparte.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Activo</th>
+            <th>Veredicto</th>
+            <th>Cómo lo usamos</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Códigos de origen M1, G1, L1, B1, W1, UTMs y enlaces cortos</td>
+            <td><span class="chip ok">Usar tal cual</span></td>
+            <td>Es la pieza más valiosa: cada mensaje a Joyce dice de qué canal vino. Toda pieza nueva lleva su UTM</td>
+          </tr>
+          <tr>
+            <td>Recorrido de 5 pasos: anuncio, landing, brochure, Vivanti, visita</td>
+            <td><span class="chip ok">Usar tal cual</span></td>
+            <td>Sin formulario. El contacto va directo a Vivanti por WhatsApp o correo</td>
+          </tr>
+          <tr>
+            <td>Estudio del comprador (145 y 83 de alta prioridad)</td>
+            <td><span class="chip ok">Usar tal cual</span></td>
+            <td>Define especialidades, hospitales y palabras clave</td>
+          </tr>
+          <tr>
+            <td>Landing</td>
+            <td><span class="chip adj">Usar con ajuste</span></td>
+            <td>Corregir el título «neta, después de costos fijos» y fechar la inflación médica de 14.8% como dato 2026
+            </td>
+          </tr>
+          <tr>
+            <td>Brochure Enero 2027</td>
+            <td><span class="chip adj">Usar con ajuste</span></td>
+            <td>Misma corrección en página 06 y condicional en página 08</td>
+          </tr>
+          <tr>
+            <td>Reglas de mensaje (sección 3.5 de la nota de cierre)</td>
+            <td><span class="chip ok">Usar tal cual</span></td>
+            <td>Se suman a nuestras reglas de oro: nombrar al médico, nunca sugerir que $25 M compran una clínica,
+              condicional en la adecuación, rótulo en cada imagen</td>
+          </tr>
+          <tr>
+            <td>Marco de las tres preguntas del comprador (40% aspiración, 40% evidencia, 20% confianza)</td>
+            <td><span class="chip ok">Usar tal cual</span></td>
+            <td>Lo usamos para balancear el calendario orgánico</td>
+          </tr>
+          <tr>
+            <td>P1 · Grupo de médicos</td>
+            <td><span class="chip ok">Usar tal cual</span></td>
+            <td>Anuncio de descubrimiento. Entra a la prueba contra P4</td>
+          </tr>
+          <tr>
+            <td>P2 · Sede común</td>
+            <td><span class="chip ret">Usar solo en retargeting</span></td>
+            <td>La maqueta es genérica; funciona para quien ya conoce el edificio</td>
+          </tr>
+          <tr>
+            <td>P3 · Torre médica contra clínica propia</td>
+            <td><span class="chip adj">Usar con ajuste</span></td>
+            <td>Cambiar «Este edificio adaptado y convertido en tu nueva clínica» por «Este edificio podría ser tu nueva
+              clínica»</td>
+          </tr>
+          <tr>
+            <td>P4 · Médico individual</td>
+            <td><span class="chip adj">Usar con ajuste</span></td>
+            <td>Anuncio de descubrimiento contra P1. Es el único que muestra el precio en portada, y eso filtra bien
+            </td>
+          </tr>
+          <tr>
+            <td>P5 · Dos quirófanos y potencial económico</td>
+            <td><span class="chip ret">Usar solo en retargeting</span></td>
+            <td>Solo a quien ya descargó el brochure o vio el video. Corregir «(NETA)» en la lámina 4 antes de pautar
+            </td>
+          </tr>
+          <tr>
+            <td>P6 · Empresario de salud</td>
+            <td><span class="chip adj">Usar con ajuste</span></td>
+            <td>Solo en LinkedIn (dueños y directivos de clínicas) y en retargeting</td>
+          </tr>
+          <tr>
+            <td>O2 · Ubicación</td>
+            <td><span class="chip adj">Usar con ajuste</span></td>
+            <td>Publicar la versión de la carpeta Reserva, que conserva la vista aérea real</td>
+          </tr>
+          <tr>
+            <td>O3 · Compra en sociedad</td>
+            <td><span class="chip adj">Usar con ajuste</span></td>
+            <td>Publicar la versión Reserva de 6 láminas: recupera el cómo y el precio. Es el mejor puente con nuestro
+              pilar del grupo médico</td>
+          </tr>
+          <tr>
+            <td>O5 · Para quien ya opera una clínica</td>
+            <td><span class="chip ok">Usar tal cual</span></td>
+            <td>Publicar la versión Reserva de 8 láminas, como recomendó Zarpara</td>
+          </tr>
+          <tr>
+            <td>Anuncio de búsqueda en Google</td>
+            <td><span class="chip adj">Usar con ajuste</span></td>
+            <td>Mantener títulos y descripciones; agregar palabras clave por especialidad y la lista de negativas</td>
+          </tr>
+          <tr>
+            <td>Prueba de LinkedIn de un mes</td>
+            <td><span class="chip save">Guardar</span></td>
+            <td>Entra en el mes 2, con la regla de lectura de Zarpara</td>
+          </tr>
+          <tr>
+            <td>Calendario del plan de operación (oct a ene)</td>
+            <td><span class="chip no">Descartar</span></td>
+            <td>Fechas vencidas. Conservamos su lógica: enero y febrero son los meses libres del médico</td>
+          </tr>
+          <tr>
+            <td>Pasos de publicación y las 12 pruebas del sitio</td>
+            <td><span class="chip ok">Usar tal cual</span></td>
+            <td>Lista de verificación antes de encender la pauta</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>O1 y O4 ya están publicadas. Dos de sus láminas afirman la adecuación sin condicional (O1 láminas 7 y 8, O4
+        lámina 7); las dejamos en el perfil, pero no las promovemos con pauta.</p>
+      <h2 class="sec brk"><span class="num">04</span>Qué conservamos y qué cambia de nuestro plan v2</h2>
+      <p>Conservamos la filosofía y el embudo; cambia una regla de fondo: el edificio y su precio ya son públicos, así
+        que dejamos de esconderlos. Lo que importa ahora es el orden y el tono, no el silencio.</p>
+      <p><strong>Se conserva</strong></p>
+      <ul class="bullet">
+        <li>La campaña como filtro y aval reputacional. El médico que nos encuentra por una referencia y revisa el
+          perfil debe ver a alguien que conoce la práctica médica, no una venta.</li>
+        <li>Los cinco pilares de contenido, con el pilar 5 (el grupo médico) como corazón. Del banco de 24 posts usamos
+          14 (ver contenido orgánico).</li>
+        <li>El embudo de descubrir, considerar y conversar, con audiencias por etapa y una variable a la vez en las
+          pruebas A/B.</li>
+        <li>La regla de optimización: si algo funciona, primero mejora la creatividad y después el presupuesto.</li>
+        <li>El trato al médico como par: sin seguimiento agresivo, y la visita con Vivanti como lugar del cierre.</li>
+        <li>Los KPI de calidad: guardados, perfil de quien interactúa, costo por contacto, y conversión de contacto a
+          visita.</li>
+      </ul>
+      <p><strong>Cambia</strong></p>
+      <table>
+        <thead>
+          <tr>
+            <th>Regla del plan v2</th>
+            <th>Regla nueva</th>
+            <th>Por qué</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Nunca mostrar el edificio, la dirección ni renders</td>
+            <td>El edificio aparece, siempre con su rótulo de fotografía actual o propuesta conceptual</td>
+            <td>Lo decidiste en octubre y ya está en la landing, el brochure y dos orgánicas. Esconderlo ahora confunde
+            </td>
+          </tr>
+          <tr>
+            <td>Nunca poner precio</td>
+            <td>El precio de $25 M aparece en anuncios y landing; nunca se habla de “oferta” ni “oportunidad única”</td>
+            <td>El precio filtra: quien sigue leyendo tiene capacidad o un grupo</td>
+          </tr>
+          <tr>
+            <td>Cuenta aparte, “Práctica Médica Independiente”</td>
+            <td>Una sola cuenta: Plutarco 1418</td>
+            <td>El píxel, los seguidores y el retargeting ya viven ahí. Dos cuentas parten una audiencia que ya es chica
+            </td>
+          </tr>
+          <tr>
+            <td>El inmueble se revela solo en conversación privada</td>
+            <td>La conversación privada se reserva para el modelo de grupo, la adecuación y los números de cada socio
+            </td>
+            <td>Lo que se guarda para la visita cambia de “qué edificio” a “cómo lo hacemos tuyo”</td>
+          </tr>
+          <tr>
+            <td>Solo Instagram y Facebook</td>
+            <td>Google, Meta y, si se aprueba, LinkedIn</td>
+            <td>El estudio mostró que 52% de los compradores potenciales tiene sitio web propio: buscan en Google</td>
+          </tr>
+          <tr>
+            <td>Sin CTA comercial</td>
+            <td>CTA suave y único: “Descarga el brochure” o “Agenda tu visita”</td>
+            <td>El recorrido de Zarpara no tiene formulario; el clic ya es la señal</td>
+          </tr>
+        </tbody>
+      </table>
+      <h2 class="sec brk"><span class="num">05</span>Estrategia y mensaje</h2>
+      <p>La línea de campaña sigue siendo la de Zarpara, «Da el siguiente paso: tu clínica propia», y nuestro eje
+        narrativo le da contenido: autonomía médica, eficiencia del acto ambulatorio y un grupo selecto de colegas.</p>
+      <p><strong>Mensaje núcleo.</strong> Una sede propia para operar como médico premium, junto a colegas de
+        especialidades complementarias, sin pagar la estructura del hospital cuando clínicamente no hace falta.</p>
+      <p><strong>Comprador principal y orden de prioridad</strong></p>
+      <ol class="ordered">
+        <li>Grupo de 3 a 8 médicos que ya comparte consultorio o se refiere pacientes. Es el 77% de los compradores de
+          alta prioridad.</li>
+        <li>Médico ancla con práctica consolidada (mediana de 14 años como especialista), que compra solo y renta
+          consultorios, o que convoca a su grupo.</li>
+        <li>Empresario de salud u operador con un plan de expansión. Solo Google, LinkedIn y retargeting.</li>
+      </ol>
+      <p><strong>Especialidades del arranque:</strong> Cirugía general, Gastroenterología y Endoscopía, y Urología (85
+        de los 145 compradores potenciales). Ginecología, Oftalmología y Dermatología entran en el mes 2 si el mes 1 lo
+        justifica. Coincide con nuestro plan v2, que ya proponía urología, ginecología y oftalmología como
+        especialidades complementarias.</p>
+      <p><strong>Hospitales:</strong> Médica Sur (46 de los 83 de alta prioridad), San Ángel Inn Universidad y Ángeles
+        Universidad. Ángeles Pedregal es ampliación.</p>
+      <p><strong>Qué responde cada pieza.</strong> Usamos las tres preguntas del comprador de Zarpara y le asignamos
+        nuestros pilares:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Pregunta del comprador</th>
+            <th>Peso</th>
+            <th>Pilares y piezas</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>¿Me interesa una clínica propia?</td>
+            <td>40%</td>
+            <td>Pilares 1, 2 y 5 (práctica médica, economía, grupo). P1, P4, O3</td>
+          </tr>
+          <tr>
+            <td>¿Tiene sentido este edificio?</td>
+            <td>40%</td>
+            <td>O1, O2, O4, P2, P3, recorrido en video, galería planta por planta</td>
+          </tr>
+          <tr>
+            <td>¿Qué debo comprobar y cómo avanzo?</td>
+            <td>20%</td>
+            <td>Pilares 3 y 4 (modelo, COFEPRIS, voz del médico). P5, O5, preguntas frecuentes, visita con Vivanti</td>
+          </tr>
+        </tbody>
+      </table>
+      <h2 class="sec brk"><span class="num">06</span>Canales, embudo y audiencias</h2>
+      <p>Google capta a quien ya busca; Meta prueba qué comprador responde y luego reencuentra a quien visitó la
+        landing; LinkedIn es el único que elige al público por profesión. Ninguna plataforma garantiza que el anuncio
+        llegue a un médico, por eso cada pieza nombra al médico en su primera línea.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Etapa</th>
+            <th>Canal y piezas</th>
+            <th>Audiencia</th>
+            <th>Objetivo en la plataforma</th>
+            <th>Señal de éxito</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Descubrir</td>
+            <td>Google: anuncio de búsqueda (G1)</td>
+            <td>Búsquedas de inmueble para clínica o consultorio, radio de 5 km alrededor de los tres hospitales y de
+              Plutarco 1418</td>
+            <td>Clics, luego conversiones ClicWhatsApp y DescargaBrochure</td>
+            <td>Costo por descarga y contactos G1</td>
+          </tr>
+          <tr>
+            <td>Descubrir</td>
+            <td>Meta: P1 contra P4, 18 días sin cambios</td>
+            <td>CDMX sur y poniente, 32 a 65 años; Advantage+ con sugerencias de intereses médicos (A del plan v2)</td>
+            <td>Visitas a la página de destino</td>
+            <td>Contactos M1 y descargas por anuncio</td>
+          </tr>
+          <tr>
+            <td>Descubrir</td>
+            <td>LinkedIn, desde el mes 2: P2, P3 y P5 a médicos especialistas; P6 y P3 a dueños y directivos solo si se
+              usa la reserva</td>
+            <td>6,500 médicos y 16,000 directivos en CDMX (medición de Zarpara)</td>
+            <td>Visitas al sitio</td>
+            <td>Al menos un contacto L1 en el mes</td>
+          </tr>
+          <tr>
+            <td>Considerar</td>
+            <td>Meta: P3, P2, O3 promovida y un carrusel educativo del pilar 5</td>
+            <td>B: interactuaron con perfil o anuncios en 90 días, vieron 25% de un video, visitaron la landing en 30
+              días</td>
+            <td>Visitas a la página de destino</td>
+            <td>Descargas del brochure</td>
+          </tr>
+          <tr>
+            <td>Conversar</td>
+            <td>Meta: P5, video del recorrido de 15 s con «Agenda tu visita», cita anónima del pilar 4</td>
+            <td>C: descargaron el brochure, vieron 50% del recorrido o hicieron clic en WhatsApp sin escribir, en 30
+              días</td>
+            <td>Clics a WhatsApp</td>
+            <td>Contactos M1 y visitas agendadas</td>
+          </tr>
+          <tr>
+            <td>Ampliar (mes 3)</td>
+            <td>Meta: P1 o P4, el ganador</td>
+            <td>D: similar al 1% de los visitantes de la landing, si pasan de 1,000</td>
+            <td>Visitas a la página de destino</td>
+            <td>Igual o menor costo por contacto que A</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><strong>Google, en concreto.</strong> Palabras clave de frase y exactas: «edificio en venta para clínica»,
+        «inmueble para clínica CDMX», «consultorio en venta torre médica», «comprar consultorio Médica Sur», «edificio
+        para consultorios en venta», «clínica de procedimientos ambulatorios» y variantes por especialidad. Negativas
+        desde el día 1: cita, síntomas, precio de cirugía, empleo, vacantes, curso, diplomado, IMSS, ISSSTE, gratis,
+        renta por hora. Una palabra se pausa si más de la mitad de 10 clics viene de pacientes o buscadores de empleo.
+      </p>
+      <p><strong>Meta, en concreto.</strong> Ubicaciones manuales: feed y reels de Instagram, feed de Facebook; sin
+        Audience Network. En P3 y P5 se desactiva «Highlight carousel card» para no alterar el orden de las láminas. Las
+        audiencias B, C y D se crean desde el píxel «Plutarco 1418 - Landing» con los eventos que la landing ya envía.
+      </p>
+      <h2 class="sec brk"><span class="num">07</span>Contenido orgánico</h2>
+      <p>Dos publicaciones por semana en Instagram y Facebook a la vez: el martes una de <strong>voz</strong>
+        (publicación educativa para médicos, de nuestro banco de 24) y el jueves una de <strong>vitrina</strong> (el
+        edificio). Así el perfil alterna «alguien entiende mi práctica» con «y aquí está la sede para hacerlo».</p>
+      <p><strong>Antes de arrancar (5 a 8 de enero):</strong> publicar O2 (Reserva), O3 (Reserva, 6 láminas) y O5
+        (Reserva, 8 láminas) con su historia y su sticker con UTM. Después fijar en este orden: O3, O2 y al final O1,
+        para que O1 quede a la izquierda.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Semana</th>
+            <th>Martes · voz (post del banco v2)</th>
+            <th>Jueves · vitrina</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>S1 · 11 ene</td>
+            <td>01 ¿Todos los procedimientos requieren hospital?</td>
+            <td>Reel del recorrido (42 s) con capítulos: exterior, privados, terrazas, estacionamiento</td>
+          </tr>
+          <tr>
+            <td>S2 · 18 ene</td>
+            <td>09 El valor de un grupo médico reducido</td>
+            <td>Así se ve hoy, planta por planta (fotografías actuales)</td>
+          </tr>
+          <tr>
+            <td>S3 · 25 ene</td>
+            <td>02 El costo invisible del modelo hospitalario</td>
+            <td>De oficina a clínica: zonificación conceptual por planta</td>
+          </tr>
+          <tr>
+            <td>S4 · 1 feb</td>
+            <td>05 ¿Quién controla la agenda médica?</td>
+            <td>Por qué ambulatoria: hasta 52% menos costo y alta el mismo día (con fuente)</td>
+          </tr>
+          <tr>
+            <td>S5 · 8 feb</td>
+            <td>14 Cuatro especialidades, una sede</td>
+            <td>Primer piso hoy: los 8 privados que podrían ser consultorios</td>
+          </tr>
+          <tr>
+            <td>S6 · 15 feb</td>
+            <td>06 Retención de honorarios: ¿por qué existe?</td>
+            <td>Segundo piso: la zona clínica que podría integrarse (hoy y propuesta)</td>
+          </tr>
+          <tr>
+            <td>S7 · 22 feb</td>
+            <td>07 Clínica independiente bien hecha (COFEPRIS)</td>
+            <td>Lo que conviene saber antes de comprar (preguntas frecuentes)</td>
+          </tr>
+          <tr>
+            <td>S8 · 1 mar</td>
+            <td>13 El quirófano que no se usa 20 horas al día</td>
+            <td>Seis pasos para convertir Plutarco 1418 en tu clínica</td>
+          </tr>
+          <tr>
+            <td>S9 · 8 mar</td>
+            <td>21 La referencia cruzada que surge sola</td>
+            <td>Cómo es una visita con Vivanti: con cita y en privado</td>
+          </tr>
+          <tr>
+            <td>S10 · 15 mar</td>
+            <td>18 De rentar quirófano a tener el propio</td>
+            <td>Tercer piso permitido: espacio para crecer con el grupo</td>
+          </tr>
+          <tr>
+            <td>S11 · 22 mar</td>
+            <td>08 La marca médica importa</td>
+            <td>Semana Santa: solo historias</td>
+          </tr>
+          <tr>
+            <td>S12 · 29 mar</td>
+            <td>24 El primer paso es una conversación</td>
+            <td>Cierre: edificio completo, agenda tu visita con Vivanti</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><strong>Historias:</strong> tres por semana. Una pregunta o encuesta discreta del pilar 2 o 4, el repost del
+        post del día y una con sticker de enlace (UTM de historia).</p>
+      <p><strong>Pies de publicación.</strong> Los de voz siguen la fórmula del plan v2: una afirmación sobria, una
+        pregunta al colega y un cierre neutro, sin CTA. Los de vitrina cierran con una sola acción: «Descarga el
+        brochure: enlace en el perfil». Máximo dos hashtags específicos.</p>
+      <p><strong>Identidad visual.</strong> Todo se produce con la identidad de Zarpara (azul tinta, marfil, cobre;
+        Newsreader, Plus Jakarta Sans e IBM Plex Mono, con licencia libre incluida en la entrega). Los carruseles de los
+        posts 02 y 03 que hicimos en octubre se rehacen con esta identidad, para que el perfil se vea como una sola
+        marca.</p>
+      <p><strong>Fuera del banco.</strong> No usamos el post 23 («No es renta de consultorios»), porque la landing y el
+        brochure sí proponen rentar consultorios. Tampoco ponemos montos por socio en orgánicas: lo decidiste el 15 y 16
+        de octubre y se respeta.</p>
+      <h2 class="sec brk"><span class="num">08</span>Pauta y presupuesto</h2>
+      <p><strong>Reglas para mover dinero (al cierre de cada mes)</strong></p>
+      <p>La base es de $60,000 más IVA en tres meses de 28 días, con una reserva de $15,000 que solo se libera al canal
+        que ya trajo contactos calificados (techo total: $75,000). El mes 1 compra datos con Google y Meta; LinkedIn
+        entra en el mes 2. Los montos son techos, no obligación de gasto. Paga Inmobiliaria Dos Alicias directo a cada
+        plataforma con su tarjeta de débito empresarial.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Periodo</th>
+            <th>Google</th>
+            <th>Meta (IG y FB)</th>
+            <th>LinkedIn</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mes 1 · 11 ene a 7 feb · descubrir</td>
+            <td>$10,000 (~$360/día)</td>
+            <td>$8,000: $4,500 a la prueba P1 contra P4 (18 días) y $3,500 a retargeting</td>
+            <td>—</td>
+            <td>$18,000</td>
+          </tr>
+          <tr>
+            <td>Mes 2 · 8 feb a 7 mar · escalar</td>
+            <td>$9,000</td>
+            <td>$8,000</td>
+            <td>$7,000: prueba de un mes, una campaña a médicos especialistas</td>
+            <td>$24,000</td>
+          </tr>
+          <tr>
+            <td>Mes 3 · 8 mar a 4 abr · convertir</td>
+            <td>$8,000</td>
+            <td>$7,000</td>
+            <td>$3,000 si pasó su prueba</td>
+            <td>$18,000</td>
+          </tr>
+          <tr>
+            <td>Base</td>
+            <td>$27,000</td>
+            <td>$23,000</td>
+            <td>$10,000</td>
+            <td>$60,000</td>
+          </tr>
+          <tr>
+            <td>Reserva</td>
+            <td>Se asigna al cierre del mes 1 o 2 al canal ganador</td>
+            <td></td>
+            <td></td>
+            <td>hasta $15,000</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Si LinkedIn no pasa su prueba, sus $3,000 del mes 3 pasan a Google o Meta, o no se gastan.</p>
+      <p><strong>Reglas para mover dinero (al cierre de cada mes)</strong></p>
+      <ol class="ordered">
+        <li>Hasta 15 puntos del presupuesto pasan al canal con menor costo por contacto que Vivanti marcó como
+          calificado. Con menos de 3 casos, decide el costo por descarga del brochure.</li>
+        <li>La reserva de $15,000 solo se libera si un canal ya trajo al menos 2 contactos calificados, y se va completa
+          a ese canal.</li>
+        <li>Si Meta no trae ningún contacto M1 en el mes 1, se queda solo en retargeting y lo demás pasa a Google.</li>
+        <li>Antes de subir presupuesto en algo que funciona, se prueba una creatividad nueva sobre el mismo mensaje
+          (regla del plan v2).</li>
+        <li>Semana Santa (22 de marzo a 4 de abril): se pausa la búsqueda de públicos nuevos en Meta y LinkedIn; siguen
+          Google y retargeting con la mitad del gasto diario.</li>
+      </ol>
+      <p><strong>Producción.</strong> No hay honorarios de agencia: yo preparo piezas, textos, configuraciones en
+        borrador y reportes; tu equipo publica y aprueba. El único gasto opcional es Canva Pro para editar piezas con la
+        identidad de Zarpara.</p>
+      <h2 class="sec brk"><span class="num">09</span>Vivanti</h2>
+      <p>Toda la campaña desemboca en un solo punto: el prospecto escribe a Joyce Figueroa, de Vivanti, por WhatsApp o
+        correo desde la landing o el brochure. No hay contacto saliente; lo que logremos depende de la pauta, del perfil
+        y de que Vivanti atienda rápido y registre bien.</p>
+      <p><strong>Visitas al edificio.</strong> Siempre con cita, individuales y atendidas en persona por Joyce, de
+        Vivanti. Todas las piezas llevan a agendar con ella; no hay eventos ni recorridos grupales.</p>
+      <p><strong>Acuerdo con Vivanti (Joyce Figueroa)</strong></p>
+      <table>
+        <thead>
+          <tr>
+            <th>Tema</th>
+            <th>Regla</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Tiempo de respuesta</td>
+            <td>El mismo día hábil; en fin de semana, el lunes antes de las 11:00</td>
+          </tr>
+          <tr>
+            <td>Bitácora</td>
+            <td>Hoja compartida: fecha, código de origen, nombre, especialidad, hospital, cómo compraría (solo, grupo,
+              operador), etapa, siguiente paso</td>
+          </tr>
+          <tr>
+            <td>Corte</td>
+            <td>Cada lunes; la revisamos juntos el martes en 20 minutos</td>
+          </tr>
+          <tr>
+            <td>Calificado</td>
+            <td>Médico especialista certificado u operador de salud, con forma de compra clara y capacidad para el
+              anticipo de 20%</td>
+          </tr>
+          <tr>
+            <td>Lo que Joyce no improvisa</td>
+            <td>Números por socio, adecuación o rendimiento: se responden con el brochure o en la visita</td>
+          </tr>
+        </tbody>
+      </table>
+      <h2 class="sec brk"><span class="num">10</span>Medición y reglas de decisión</h2>
+      <p>Se mide por calidad, no por volumen: la cifra que manda es el contacto que Joyce marca como calificado y la
+        visita realizada, por código de origen. Cada martes reviso las fuentes y te entrego un reporte de una página.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Fuente</th>
+            <th>Qué mide</th>
+            <th>De dónde sale</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Google Analytics 4</td>
+            <td>Visitas por canal; eventos DescargaBrochure, ClicWhatsApp, ClicCorreo, SolicitaVisita, Recorrido50 y
+              RecorridoFin</td>
+            <td>La landing ya los envía al instalar la etiqueta</td>
+          </tr>
+          <tr>
+            <td>Píxel de Meta</td>
+            <td>Los mismos eventos y las audiencias B, C y D</td>
+            <td>Píxel «Plutarco 1418 - Landing»</td>
+          </tr>
+          <tr>
+            <td>Google Ads, Meta y LinkedIn</td>
+            <td>Impresiones, clics, costo por clic, costo por descarga</td>
+            <td>Cada administrador de anuncios</td>
+          </tr>
+          <tr>
+            <td>Bitácora de Vivanti</td>
+            <td>Contactos por código, calificados, visitas</td>
+            <td>Hoja compartida, corte del lunes</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><strong>Reglas de lectura</strong></p>
+      <ol class="ordered">
+        <li><strong>Prueba P1 contra P4 (día 18).</strong> Gana el anuncio con más contactos M1 más visitas. Si entre
+          los dos suman menos de 3 contactos, gana el de menor costo por descarga del brochure. El ganador define si
+          Meta habla al grupo o al médico individual el resto de la campaña. Ninguno de los dos se edita durante la
+          prueba.</li>
+        <li><strong>LinkedIn (día 14 y día 28).</strong> A las dos semanas, si una campaña casi no gasta, se amplía su
+          audiencia. Al cierre: un contacto L1 o más, sigue; cero contactos pero tasa de clics de 0.6% o más, se cambia
+          el anuncio; clics casi en cero, sale. Es la regla de Zarpara.</li>
+        <li><strong>Google (semanal).</strong> Se pausa toda palabra clave con 10 clics o más y ninguna descarga, o con
+          mayoría de búsquedas de pacientes o empleo.</li>
+        <li><strong>Retargeting (quincenal).</strong> Si la frecuencia pasa de 4 por persona en 14 días, se rota la
+          pieza.</li>
+      </ol>
+      <p><strong>Señales de alerta.</strong> Más de la mitad de los contactos no son médicos ni operadores; Joyce tarda
+        más de un día hábil; una pieza genera comentarios sobre «inversión» o «renta» en lugar de práctica médica.
+        Cualquiera de las tres se revisa esa misma semana.</p>
+      <h2 class="sec brk"><span class="num">11</span>Correcciones antes de pautar</h2>
+      <p>Nueve pendientes para tener listos antes del 11 de enero. Los cuatro primeros protegen la credibilidad: un
+        médico que haga la cuenta o visite el edificio no debe encontrar una diferencia con lo que vio.</p>
+      <ul class="check">
+        <li><strong>«Neta, después de costos fijos».</strong> La cifra de $9.8 M es 8 casos × 245 días × $5,000 y no
+          resta costos fijos. Cambiar a «antes de costos fijos y administrativos» en la landing, en la página 06 del
+          brochure y en la lámina 4 de P5 (dice «(NETA)»). Zarpara estima que con costos fijos de ~$2.6 M el resultado
+          sería ~$7.2 M.</li>
+        <li><strong>Adecuación en condicional.</strong> P3 lámina 2 («adaptado y convertido») y brochure página 08
+          («permite habilitar hasta ocho consultorios») pasan a «podría». Las láminas de O1 y O4 ya publicadas no se
+          promueven.</li>
+        <li><strong>Inflación médica.</strong> El 14.8% es el dato de Aon para 2026. Indicar «2026» en O3 y en la página
+          01 del brochure, o actualizar a la proyección 2027 de 13.7%.</li>
+        <li><strong>Fotos de fachada y estacionamiento.</strong> Confirmar que las versiones del 30 de noviembre,
+          rotuladas «Fotografía actual», muestran el edificio como está hoy.</li>
+        <li><strong>Brochure de enero.</strong> Subir «Enero 2027» a Cloudflare con el nombre
+          Plutarco-1418-brochure.pdf.</li>
+        <li><strong>Medición.</strong> Hoy la landing no tiene ninguna de las dos. Crear la propiedad de Google
+          Analytics 4, pegar la etiqueta y el píxel entre «MEDICIÓN · INICIO» y «MEDICIÓN · FIN», y hacer la prueba 12
+          (ClicWhatsApp aparece en tiempo real).</li>
+        <li><strong>Aviso de privacidad.</strong> Escribir la fecha de publicación en lugar de «Se fija al publicar».
+        </li>
+        <li><strong>Seguridad.</strong> Verificación en dos pasos para todas las personas del portafolio comercial de
+          Meta, y confirmar que el control total ya está a nombre de Dos Alicias.</li>
+        <li><strong>Dominio.</strong> Recordatorio para renovar plutarco1418.mx en Akky antes del 12 de octubre de 2027.
+        </li>
+      </ul>
+      <p>Puedo hacer yo las correcciones de texto en el código de la landing y preparar las láminas corregidas; las del
+        brochure requieren el archivo editable, que Zarpara no entrega, así que lo reharíamos desde el PDF.</p>
+      <h2 class="sec brk"><span class="num">12</span>Calendario semana por semana</h2>
+      <p>Preparación en las fiestas, salida el lunes 11 de enero y cierre el 4 de abril, con una revisión de presupuesto
+        al final de cada mes.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Semana</th>
+            <th>Pauta</th>
+            <th>Orgánico (vitrina del jueves)</th>
+            <th>Decisión o entregable</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>S0 · 21 dic a 10 ene</td>
+            <td>Crear cuenta de Google Ads; configurar campañas en borrador; audiencias B y C</td>
+            <td>Correcciones; medición; O2, O3 y O5 del 5 al 8 de enero; acuerdo y bitácora con Joyce</td>
+            <td>Lista de verificación completa el 8 de enero</td>
+          </tr>
+          <tr>
+            <td>S1 · 11 ene</td>
+            <td>Encender Google y la prueba P1 contra P4</td>
+            <td>Reel del recorrido; primer post de voz</td>
+            <td>Primer reporte el martes 19</td>
+          </tr>
+          <tr>
+            <td>S2 · 18 ene</td>
+            <td>Primer ajuste de palabras en Google</td>
+            <td>Galería planta por planta</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>S3 · 25 ene</td>
+            <td>Retargeting con P3 y P2 a audiencia B</td>
+            <td>Zonificación conceptual por planta</td>
+            <td>Crear página de empresa en LinkedIn</td>
+          </tr>
+          <tr>
+            <td>S4 · 1 feb</td>
+            <td>Cierra la prueba P1 contra P4 (29 ene); Meta se queda con el ganador</td>
+            <td>Por qué ambulatoria</td>
+            <td>Cierre del mes 1 y reparto del mes 2</td>
+          </tr>
+          <tr>
+            <td>S5 · 8 feb</td>
+            <td>Meta: ganador + nueva creatividad del mismo mensaje; BOFU con P5 y video de 15 s; encender LinkedIn</td>
+            <td>Primer piso hoy</td>
+            <td>¿Se amplía a Ginecología, Oftalmología o Ángeles Pedregal?</td>
+          </tr>
+          <tr>
+            <td>S6 · 15 feb</td>
+            <td>Escalar en el canal con menor costo por contacto calificado</td>
+            <td>Segundo piso: zona clínica posible</td>
+            <td>Revisión de la bitácora a media campaña</td>
+          </tr>
+          <tr>
+            <td>S7 · 22 feb</td>
+            <td>Rotar retargeting si la frecuencia pasa de 4</td>
+            <td>Preguntas frecuentes</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>S8 · 1 mar</td>
+            <td>Audiencia D (similar) si hay 1,000 visitantes</td>
+            <td>Seis pasos para tu clínica propia</td>
+            <td>Cierre del mes 2, lectura final de LinkedIn y reparto del mes 3</td>
+          </tr>
+          <tr>
+            <td>S9 · 8 mar</td>
+            <td>Foco en BOFU: «Agenda tu visita»</td>
+            <td>Cómo es una visita con Vivanti</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>S10 · 15 mar</td>
+            <td>Retargeting a quienes descargaron el brochure</td>
+            <td>Tercer piso permitido</td>
+            <td>Lista de grupos en conversación</td>
+          </tr>
+          <tr>
+            <td>S11 · 22 mar</td>
+            <td>Semana Santa: solo Google y retargeting a media intensidad</td>
+            <td>Solo historias</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>S12 · 29 mar</td>
+            <td>Igual que S11</td>
+            <td>Post 24 y cierre</td>
+            <td>Informe final el 6 de abril y decisión de continuar</td>
+          </tr>
+        </tbody>
+      </table>
+      <h2 class="sec brk"><span class="num">13</span>Reglas de oro</h2>
+      <p>Toda pieza nueva pasa por estas ocho reglas antes de publicarse; juntan las de nuestro plan v2 y las de
+        Zarpara.</p>
+      <ol class="ordered">
+        <li>Nombra al médico, a la práctica médica o a la clínica propia en la primera línea.</li>
+        <li>Nunca sugiere que $25 M compran una clínica funcionando: adecuación, equipamiento y gastos de adquisición
+          van aparte.</li>
+        <li>La adecuación siempre en condicional, y toda imagen con su rótulo: «Fotografía actual» o «Propuesta
+          conceptual».</li>
+        <li>Las cifras económicas son escenarios de operación madura, con su fuente y sin la palabra «neta» si no lo
+          son.</li>
+        <li>Se dice «compra en sociedad», nunca «copropiedad»; se vende el edificio completo.</li>
+        <li>Sin «inversión imperdible», «negocio», «ahorro», emojis comerciales ni hashtags genéricos. Se habla de
+          autonomía, eficiencia y buena práctica médica.</li>
+        <li>Al médico se le trata como par. No le escribimos primero: si escribe al perfil, se le responde breve y se le
+          pasa con Joyce.</li>
+        <li>Si algo funciona, primero se mejora la creatividad y después el presupuesto.</li>
+      </ol>
+      <h2 class="sec brk"><span class="num">14</span>Decisiones</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Tema</th>
+            <th>Decisión</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Presupuesto de pauta</td>
+            <td>Entre $50,000 y $75,000: base de $60,000 y reserva de $15,000 por resultados</td>
+          </tr>
+          <tr>
+            <td>LinkedIn</td>
+            <td>Entra en el mes 2, un mes de prueba</td>
+          </tr>
+          <tr>
+            <td>Perfiles de Instagram y Facebook</td>
+            <td>Uno solo, el de Plutarco 1418 dentro del portafolio comercial de Dos Alicias; no se abre un perfil
+              educativo aparte</td>
+          </tr>
+          <tr>
+            <td>Quién publica y paga</td>
+            <td>Publica tu equipo; paga Inmobiliaria Dos Alicias con su tarjeta de débito empresarial</td>
+          </tr>
+          <tr>
+            <td>Visitas al edificio</td>
+            <td>Solo con cita, individuales y a cargo de Vivanti; sin desayunos ni recorridos grupales</td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+    <div class="foot"><span>Plan de Campaña Digital · Plutarco 1418 · Confidencial</span><span>Inmobiliaria Dos
+        Alicias</span></div>
+  </div>
+</body>
+
+</html>
